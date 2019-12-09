@@ -1,0 +1,1 @@
+Azure Databricks ハンズオンセミナー の手順書になります。 Databricks サブスクリプションが付与されている Azure アカウントをお持ちの方向けの資料です。
